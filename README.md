@@ -71,7 +71,8 @@ I use GitHub to document my progress, experiment with ideas, and turn what I lea
 I'm always interested in learning from other developers, discussing projects, and discovering new ideas.
 
 - **GitHub:** [@Rahul678910](https://github.com/Rahul678910)
-- **LinkedIn:** Add your LinkedIn profile link here.
+- **LinkedIn:** www.linkedin.com/in/ramdas-murmu-765500211
+
 
 ---
 
