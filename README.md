@@ -8,7 +8,7 @@ I believe the best way to learn programming is to build something, break it, und
 
 - 🎓 **Education:** Diploma in Computer Science Engineering
 - 🐍 **Primary language:** Python
-- 🤖 **Interests:** Artificial Intelligence, Machine Learning, and Software Development
+- 🤖 **Interests:** Artificial Intelligence, Game Developer, and Software Development
 - 🛠️ **Currently:** Improving my programming skills and building practical projects
 - 🎯 **Goal:** Become a skilled Developer by learning consistently and building useful things
 
